@@ -1,0 +1,12 @@
+{
+  "name": "aap-fresh",
+  "version": "1.0.0",
+  "description": "Premium Organic Vegetables Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
